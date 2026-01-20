@@ -1,5 +1,8 @@
 # Zephyr Example Application
 
+This fork adds a setup script and places the dependencies under workspace/deps and is otherwise identical to [zephyrproject-rtos/example-application](https://github.com/zephyrproject-rtos/example-application).
+
+
 <a href="https://github.com/zephyrproject-rtos/example-application/actions/workflows/build.yml?query=branch%3Amain">
   <img src="https://github.com/zephyrproject-rtos/example-application/actions/workflows/build.yml/badge.svg?event=push">
 </a>
