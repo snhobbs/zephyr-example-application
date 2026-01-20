@@ -16,6 +16,7 @@ manifest:
       import:
         # By using name-allowlist we can clone only the modules that are
         # strictly needed by the application.
+        path-prefix: deps
         name-allowlist:
           - cmsis_6    # required by the ARM port for Cortex-M
           - hal_nordic # required by the custom_plank board (Nordic based)
